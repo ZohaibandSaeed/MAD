@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"auth-zohaib","appId":"1:299050436111:android:4f871c4e5ac704c872457a","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"auth-zohaib","configurations":{"android":"1:299050436111:android:4f871c4e5ac704c872457a","web":"1:299050436111:web:bedc0a3ced0e18ce72457a"}}}}}}
