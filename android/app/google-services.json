@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "169203760145",
+    "project_id": "mess-zohaib",
+    "storage_bucket": "mess-zohaib.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:169203760145:android:7ca85186808d5c149785b0",
+        "android_client_info": {
+          "package_name": "com.example.mess"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "169203760145-85mn4h7g5ula06a97jv619hk6lg6ns55.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4jpUlX4v8yOL27I_5gKvnd4lK0mSmeVc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "169203760145-85mn4h7g5ula06a97jv619hk6lg6ns55.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "169203760145-r03pdghfsnb2lp4mcuhmbaeu8aapecuf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.mess"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
