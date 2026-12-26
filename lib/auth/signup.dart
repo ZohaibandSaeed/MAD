@@ -13,18 +13,23 @@ class SignUpScreen extends StatefulWidget {
 class _SignUpScreenState extends State<SignUpScreen> {
   final TextEditingController _email = TextEditingController();
   final TextEditingController _password = TextEditingController();
+  final TextEditingController _confirmpassword = TextEditingController();
 
   Future<void> submit() async {
     try {
-      await FirebaseAuth.instance.createUserWithEmailAndPassword(
-        email: _email.text,
-        password: _password.text,
-      );
-      print("user created successfully");
-      Navigator.push(
-        context,
-        MaterialPageRoute(builder: (context) => WelcomeScreen()),
-      );
+      if (_password.text == _confirmpassword.text) {
+        await FirebaseAuth.instance.createUserWithEmailAndPassword(
+          email: _email.text,
+          password: _password.text,
+        );
+        print("user created successfully");
+        Navigator.push(
+          context,
+          MaterialPageRoute(builder: (context) => WelcomeScreen()),
+        );
+      } else {
+        print("password and confirm password not matched");
+      }
     } on FirebaseAuthException catch (e) {
       if (e.code == 'weak-password') {
         print('The password provided is too weak.');
@@ -57,6 +62,13 @@ class _SignUpScreenState extends State<SignUpScreen> {
               decoration: InputDecoration(
                 label: Text("Password"),
                 hint: Text("Enter your password"),
+              ),
+            ),
+            TextField(
+              controller: _confirmpassword,
+              decoration: InputDecoration(
+                label: Text("Confirm Password"),
+                hint: Text("Enter your confirm password"),
               ),
             ),
             ElevatedButton(
