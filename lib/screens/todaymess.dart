@@ -1,9 +1,30 @@
 import 'package:flutter/material.dart';
 
-class CreateMess extends StatelessWidget {
-  CreateMess({super.key});
+class TodayMess extends StatelessWidget {
+  TodayMess({super.key});
 
   final int currentday = DateTime.now().weekday;
+
+  String getDayName() {
+    switch (currentday) {
+      case 1:
+        return "Monday";
+      case 2:
+        return "Tuesday";
+      case 3:
+        return "Wednesday";
+      case 4:
+        return "Thursday";
+      case 5:
+        return "Friday";
+      case 6:
+        return "Saturday";
+      case 7:
+        return "Sunday";
+      default:
+        return "";
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -14,7 +35,7 @@ class CreateMess extends StatelessWidget {
         foregroundColor: Colors.white,
         automaticallyImplyLeading: false,
         title: const Text(
-          'CreateMess',
+          'Today Mess',
           style: TextStyle(fontWeight: FontWeight.bold),
         ),
       ),
@@ -151,6 +172,15 @@ class CreateMess extends StatelessWidget {
                 ),
               ),
             ],
+          ),
+          SizedBox(height: 20),
+          Text(
+            getDayName(),
+            style: TextStyle(
+              fontSize: 20,
+              fontWeight: FontWeight.bold,
+              color: Colors.teal,
+            ),
           ),
         ],
       ),
