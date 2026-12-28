@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:auth/screens/create_mess_screen.dart';
+import 'package:auth/screens/history_of_mess_screen.dart';
 
 class WelcomeScreen extends StatelessWidget {
   const WelcomeScreen({super.key});
@@ -291,7 +293,23 @@ class WelcomeScreen extends StatelessWidget {
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
       child: InkWell(
         borderRadius: BorderRadius.circular(14),
-        onTap: () => _showComingSoon(context, title),
+        onTap: () {
+          if (title == 'Create Mess') {
+            Navigator.push(
+              context,
+              MaterialPageRoute(builder: (context) => const CreateMessScreen()),
+            );
+          } else if (title == 'History of Mess') {
+            Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder: (context) => const HistoryOfMessScreen(),
+              ),
+            );
+          } else {
+            _showComingSoon(context, title);
+          }
+        },
         child: Padding(
           padding: const EdgeInsets.all(14),
           child: Column(
