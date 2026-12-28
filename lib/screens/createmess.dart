@@ -57,6 +57,7 @@ class _CreateMessState extends State<CreateMess> {
               );
             }).toList(),
           ),
+          SizedBox(height: 25),
         ],
       ),
     ));
